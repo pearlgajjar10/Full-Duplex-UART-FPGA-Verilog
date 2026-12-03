@@ -4,7 +4,7 @@ A full-duplex UART written from scratch in **Verilog HDL** (Quartus II / ModelSi
 
 ## Key Features
 
-* **Dual-Counter Baud Generator:** Divides the 50 MHz clock into single-cycle timing pulses—a 13-bit counter (`0–5207`) for 9600 Hz transmission (`tx_enb`) and a 9-bit counter (`0–324`) for 16× receiver oversampling (`rx_enb` at 153.6 kHz).
+* **Dual-Counter Baud Generator:** Divides the 50 MHz clock into single-cycle timing pulses: a 13-bit counter (`0–5207`) for 9600 Hz transmission (`tx_enb`) and a 9-bit counter (`0–324`) for 16× receiver oversampling (`rx_enb` at 153.6 kHz).
 * **4-State Transmitter FSM:** Loads an 8-bit input (`data_in`) on `wr_enb`, steps through `IDLE`, `START`, `DATA`, and `STOP` states to send bits LSB-first, and raises a `busy` flag while transmitting.
 * **3-State Receiver FSM (16× Oversampling):**
   i. **2-Flip-Flop Synchronizer:** Passes the incoming `rx` signal through two flip-flops (`rx_sync1`, `rx_sync2`) to prevent timing glitches across separate board clocks.
