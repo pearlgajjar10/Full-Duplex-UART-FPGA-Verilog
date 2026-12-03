@@ -19,4 +19,4 @@ A full-duplex **8N1 UART (9600 baud)** built from scratch in **Verilog HDL** (Qu
 * `uart_rx.v` — 3-state serial-to-parallel receiver FSM with 2-FF sync and 16× mid-bit sampling.
 * `uart_top.v` — Top-level full-duplex UART connecting all modules to DE2 switches, keys, LEDs, and GPIO.
 * `tx_top.v` & `rx_top.v` — Standalone TX and RX wrappers for individual hardware testing.
-* `uart_report.pdf` — Full report with FSM diagrams, RTL schematics, ModelSim waveforms, and hardware test photos.
+* `uart_report.pdf` — Full report with FSM diagrams, RTL schematics, and hardware test photos.
